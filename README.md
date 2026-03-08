@@ -1,6 +1,7 @@
 # ProteotypicPy ☕
 
 ProteotypicPy is a Streamlit application that performs *in silico* tryptic digestion of proteins from a given FASTA file. It identifies peptides, calculates various properties, and determines whether they are proteotypic (unique to a single protein) or shared among multiple proteins.
+Disclaim: This repo was created using Antigravity IDE by Google.
 
 ## Features
 
